@@ -1,0 +1,21 @@
+{
+  "hostname": "pws-OptiPlex-7070",
+  "date": "2026-04-05",
+  "threads": 8,
+  "model": "Bonsai-8B.gguf",
+  "cpu": "Intel Core i7-9700 @ 3.00GHz (8C/8T)",
+  "patch": "v7_avx2",
+  "results": {
+    "short_prompt_tps": 13.4,
+    "short_gen_tps": 8.4,
+    "long_prompt_tps": null,
+    "long_gen_tps": null,
+    "bench_pp32_tps": null,
+    "bench_tg64_tps": null
+  },
+  "baseline": {
+    "short_prompt_tps": 0.2,
+    "short_gen_tps": 0.3,
+    "note": "generic scalar kernel"
+  }
+}

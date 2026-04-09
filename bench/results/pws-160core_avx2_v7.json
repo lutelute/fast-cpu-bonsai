@@ -1,0 +1,21 @@
+{
+  "hostname": "pws-160core",
+  "date": "2026-04-05",
+  "threads": 80,
+  "model": "Bonsai-8B.gguf",
+  "cpu": "Intel Xeon E7-8870 v4 @ 2.10GHz (x4 sockets, 80C/160T)",
+  "patch": "v7_avx2",
+  "results": {
+    "short_prompt_tps": 36.9,
+    "short_gen_tps": 1.9,
+    "long_prompt_tps": null,
+    "long_gen_tps": null,
+    "bench_pp32_tps": null,
+    "bench_tg64_tps": null
+  },
+  "baseline": {
+    "short_prompt_tps": 1.6,
+    "short_gen_tps": 0.8,
+    "note": "generic scalar kernel"
+  }
+}

@@ -1,0 +1,4 @@
+kernels/test_correctness
+*.o
+*.dSYM/
+__pycache__/
